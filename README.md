@@ -1,6 +1,6 @@
 # Sales Dashboard Analysis
 
-Sales Dashboard Analysis combines the existing customer shopping analysis, PostgreSQL business queries, and Power BI report with a local Streamlit app. It presents descriptive purchase analytics, reproducible exploratory K-Means customer profiles, and transparent rule-based business insights.
+Sales Dashboard Analysis combines the existing customer shopping analysis, MySQL business queries, and Power BI report with a local Streamlit app. It presents descriptive purchase analytics, reproducible exploratory K-Means customer profiles, and transparent rule-based business insights.
 
 The application works from the included CSV without a database or external AI service. PostgreSQL is optional. The existing Power BI file is preserved and downloadable; it is not embedded as an interactive web report.
 
